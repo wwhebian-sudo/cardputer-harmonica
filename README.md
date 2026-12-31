@@ -1,3 +1,15 @@
+<!-- en-overview-added -->
+> **English Overview** · *Full Chinese documentation is preserved below.*
+
+# cardputer-harmonica
+
+10-hole harmonica simulator v2 with offline-synthesized reed sample engine and Paddy Richter tuning for **M5Stack Cardputer ADV**.
+
+- **Hardware / Platform**: M5Stack Cardputer ADV (ESP32-S3)
+- **Author**: [Hebian (`wwhebian-sudo`)](https://github.com/wwhebian-sudo)
+
+---
+
 # Cardputer ADV 十孔口琴模拟器 v2（全真音色版）
 
 用 M5Stack Cardputer ADV 模拟十孔布鲁斯口琴。**v2 采用离线合成的簧片采样引擎**（含起吹瞬态、气息噪声、簧片晃动、共振峰音色），通过自管 I2S + ES8311 实时变调播放，音色远比 v1 的波形合成接近真实口琴。开机默认 **Paddy 标准调音（3 孔吹音改 A）**，对应 HOHNER Special 20 Paddy 款。
